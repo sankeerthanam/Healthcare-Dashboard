@@ -11,6 +11,8 @@
 * Provide insights into patient demographics (gender, insurance provider, race).
 * Enable regional comparisons across England, Northern Ireland, Scotland, and Wales.
 
+![Healthcare Dashboard](https://github.com/user-attachments/assets/5712b2a8-39b8-4e24-8c16-c369c79bae32)
+
 📌 Dashboard Features
 
 * Billing by Procedure: X-Ray, CT Scan, MRI Scan, Ultrasound, Blood Test.
